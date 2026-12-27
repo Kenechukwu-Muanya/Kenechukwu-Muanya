@@ -31,4 +31,5 @@ complete, including Advanced RAG with Vector Databases and Retrievers at 100%.
 
 ## Elsewhere
 
+LinkedIn: [Kenechukwu Muanya](https://www.linkedin.com/in/kenechukwu-muanya/) ·
 X: [@the_ai_advocate](https://x.com/the_ai_advocate)
