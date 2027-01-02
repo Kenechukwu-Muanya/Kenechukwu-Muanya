@@ -1,26 +1,16 @@
 # Kenechukwu Muanya (Kaycee)
 
-Mechatronics engineer building retrieval-augmented generation and agentic AI
-systems that answer from real documents, with citations you can verify.
+Mechatronics engineer building RAG and agentic AI systems for engineering documents, with grounded citations and deterministic verification.
 
-## Featured project
+## Featured projects
 
-**[eng-verify-mcp](https://github.com/Kenechukwu-Muanya/eng-verify-mcp)** — a
-Deterministic Engineering & Physics Verifier for AI agents. Python package, CLI,
-and MCP server using SymPy and Pint to check units, dimensions, tolerances,
-safety factors, and datasheet bounds. Install with `uvx eng-verify-mcp`.
+**[eng-verify-mcp](https://github.com/Kenechukwu-Muanya/eng-verify-mcp)** — a deterministic engineering and physics verifier for AI agents. Python package, CLI, and MCP server using SymPy and Pint to check units, dimensions, tolerances, safety factors, and datasheet bounds. Install with `uvx eng-verify-mcp`.
 
-Also: **[eng-spec-rag](https://github.com/Kenechukwu-Muanya/eng-spec-rag)** —
-Engineering Spec & Datasheet RAG Assistant with grounded citations.
+**[eng-spec-rag](https://github.com/Kenechukwu-Muanya/eng-spec-rag)** — an engineering spec and datasheet RAG assistant with grounded citations.
 
 ## What I work with
 
-Python · LangChain · LlamaIndex · ChromaDB · FAISS · Gradio · Flask ·
-SolidWorks · CAD & computational modelling
-
-## Currently
-
-Completing IBM's RAG and Agentic AI Professional Certificate — Courses 1–6 complete.
+Python · LangChain · LlamaIndex · ChromaDB · FAISS · Gradio · Flask · SolidWorks
 
 ## Elsewhere
 
